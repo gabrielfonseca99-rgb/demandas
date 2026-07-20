@@ -1,0 +1,6 @@
+--- src/components/DemandModal.tsx
++++ src/components/DemandModal.tsx
+@@ -829,136 +829,6 @@
+-              {/* COMMENTS MANAGER */}
+-              <div className="lg:col-span-12 space-y-6">
+...
